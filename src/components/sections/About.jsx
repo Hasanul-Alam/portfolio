@@ -72,14 +72,12 @@ export default function About() {
                 I am a passionate Mobile App Developer currently working as a
                 Software Engineer at
                 <a
-                  href="https://lancepilot.com"
+                  href="https://www.deligo.pt"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   {" "}
-                  <span className="text-blue-400 font-semibold">
-                    Lancepilot LTD
-                  </span>
+                  <span className="text-blue-400 font-semibold">Deligo</span>
                 </a>{" "}
                 where I contribute to building innovative mobile solutions that
                 make a difference.
@@ -91,14 +89,16 @@ export default function About() {
                 I have successfully developed and launched multiple
                 production-level applications including
                 <span className="font-semibold text-white"> Linbox</span>{" "}
-                (available on both App Store and Play Store),
+                (available on App Store),
                 <span className="font-semibold text-white">
                   {" "}
                   Start-Startups
                 </span>{" "}
                 (e-commerce platform), and{" "}
-                <span className="font-semibold text-white">Subsavely</span>{" "}
-                (subscription management system).
+                <span className="font-semibold text-white">
+                  Deligo Fleet Manager
+                </span>{" "}
+                (a management system).
               </p>
 
               <p>
@@ -112,11 +112,11 @@ export default function About() {
             {/* Quick Stats */}
             <div className="grid grid-cols-3 gap-4 mb-8">
               <div className="text-center p-4 bg-gray-800/50 rounded-lg backdrop-blur-sm">
-                <div className="text-3xl font-bold text-blue-400 mb-2">3+</div>
+                <div className="text-3xl font-bold text-blue-400 mb-2">8+</div>
                 <div className="text-sm text-gray-400">Apps Launched</div>
               </div>
               <div className="text-center p-4 bg-gray-800/50 rounded-lg backdrop-blur-sm">
-                <div className="text-3xl font-bold text-blue-400 mb-2">1+</div>
+                <div className="text-3xl font-bold text-blue-400 mb-2">2+</div>
                 <div className="text-sm text-gray-400">Year Experience</div>
               </div>
               <div className="text-center p-4 bg-gray-800/50 rounded-lg backdrop-blur-sm">
